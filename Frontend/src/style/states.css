@@ -1,0 +1,38 @@
+/* Wrapper div for all state cards */
+.states-top-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+}
+
+/* Individual state box */
+.state-box {
+    padding: 20px;
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: 600;
+    width: 260px;
+    background-color: var(--secondary-color);
+    color: #fff;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: none;
+}
+
+.state-box:hover {
+    background-color: var(--primary-hover-color);
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Center the entire state section content */
+.state-container {
+    text-align: center;
+    padding: 30px 10px;
+}

@@ -1,0 +1,29 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Roboto Slab", serif;
+  /* background-color: #110227; */
+}
+
+
+
+.roboto-slab {
+  font-family: "Roboto Slab", serif;
+  /* font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal; */
+}
+
+
+:root {
+  --primary-color: #2287f3;
+  --primary-hover-color: #AED2FF;
+  --secondary-color: #302e7d;
+  --secondary-hover-color: #0056b3;
+  --danger-color: #dc3545;
+  --danger-hover-color: #c82333;
+  --background-color: #fff;
+  --box-shadow-color: rgba(0, 0, 0, 0.1);
+  --border-color: #ccc;
+}
